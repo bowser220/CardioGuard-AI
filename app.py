@@ -20,7 +20,11 @@ MODEL_PATH = Path(__file__).parent / "cardioguard_model.pkl"
 def load_model():
     # Load only a model file you created yourself or otherwise trust.
     return joblib.load(MODEL_PATH)
+@st.cache_resource
+def load_model():
+    return joblib.load("cardioguard_model.pkl")
 
+model = load_model()
 
 
 # -----------------------------
