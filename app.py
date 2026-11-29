@@ -5,7 +5,10 @@ import streamlit as st
 import plotly.graph_objects as go
 from pathlib import Path
 
+import sklearn
+import streamlit as st
 
+st.write("Installed scikit-learn:", sklearn.__version__)
 # -----------------------------
 # App configuration
 # -----------------------------
